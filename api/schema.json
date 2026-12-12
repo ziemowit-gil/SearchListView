@@ -1,0 +1,14 @@
+[
+  {
+    "namespace": "searchListView",
+    "functions": [
+      {
+        "name": "enable",
+        "type": "function",
+        "async": true,
+        "description": "Włącza otwieranie wyników wyszukiwania jako listy. Zwraca false, gdy program nie obsługuje tego ustawienia.",
+        "parameters": []
+      }
+    ]
+  }
+]
