@@ -2,5 +2,5 @@
 # Buduje searchlistview.xpi z plików wtyczki.
 cd "$(dirname "$0")" || exit 1
 rm -f searchlistview.xpi
-zip -q -r searchlistview.xpi manifest.json background.js api
+zip -q -r searchlistview.xpi manifest.json background.js api LICENSE
 echo "Gotowe: searchlistview.xpi"

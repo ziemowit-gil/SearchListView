@@ -45,3 +45,7 @@ Dodatki i motywy → SearchListView → Usuń. Widok fasetowy wraca przy następ
 | `api/schema.json` | definicja Experiment API |
 | `api/implementation.js` | ustawia i przywraca `gloda.show_as_list_by_default` |
 | `build.sh` | pakuje wtyczkę do `searchlistview.xpi` |
+
+## Licencja
+
+[MIT](LICENSE)
