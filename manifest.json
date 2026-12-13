@@ -2,8 +2,9 @@
   "manifest_version": 2,
   "name": "SearchListView",
   "description": "Wyniki wyszukiwania globalnego otwierają się od razu jako zwykła lista wiadomości, bez widoku fasetowego.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "ZG",
+  "icons": { "64": "logo-icon.svg" },
   "browser_specific_settings": {
     "gecko": {
       "id": "searchlistview@zg.local",

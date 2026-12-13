@@ -4,6 +4,8 @@ Mała wtyczka do Betterbirda. Wyniki wyszukiwania globalnego otwierają się od 
 
 Autor: ZG
 
+Część zestawu [MyBirdSimpleConfig](https://github.com/ziemowit-gil/MyBirdSimpleConfig).
+
 ## Co robi
 
 Betterbird ma ukryte ustawienie `gloda.show_as_list_by_default`. Gdy jest włączone, wyszukiwanie z paska u góry, z szybkiego filtra i z książki adresowej otwiera kartę z listą wiadomości: z kolumnami, sortowaniem i panelem podglądu, tak jak zwykły folder.
