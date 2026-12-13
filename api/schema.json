@@ -8,6 +8,39 @@
         "async": true,
         "description": "Włącza otwieranie wyników wyszukiwania jako listy. Zwraca false, gdy program nie obsługuje tego ustawienia.",
         "parameters": []
+      },
+      {
+        "name": "setFilters",
+        "type": "function",
+        "async": true,
+        "description": "Przekazuje listę zapisanych filtrów do paska w oknie poczty.",
+        "parameters": [
+          {
+            "name": "filters",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "name": "onFiltersChanged",
+        "type": "function",
+        "description": "Użytkownik zmienił listę zapisanych filtrów (zapis, edycja, kolejność, usunięcie, użycie).",
+        "parameters": [
+          {
+            "name": "filters",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          }
+        ]
       }
     ]
   }

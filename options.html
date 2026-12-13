@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <title>SearchListView – zapisane filtry</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 14px/1.5 system-ui, sans-serif; margin: 12px 16px; }
+    h1 { font-size: 1.1rem; margin: 0 0 8px; }
+    p { margin: 6px 0; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0; }
+    button { min-height: 28px; padding: 2px 12px; }
+    :focus-visible { outline: 2px solid AccentColor; outline-offset: 2px; }
+    #status { min-height: 1.5em; }
+  </style>
+</head>
+<body>
+  <h1>Zapisane filtry wyszukiwania</h1>
+  <p id="count"></p>
+  <p>Filtry zapisujesz i porządkujesz na liście wyników wyszukiwania (przyciski „Zapisz filtr” i „Filtry”). Tutaj przeniesiesz je do innego profilu Betterbirda.</p>
+  <div class="row">
+    <button type="button" id="export">Eksportuj filtry (JSON)</button>
+    <button type="button" id="import">Importuj filtry (JSON)</button>
+    <input type="file" id="file" accept="application/json,.json" hidden>
+  </div>
+  <label><input type="checkbox" id="replace"> Przy imporcie zastąp obecne filtry zamiast dopisywać</label>
+  <p id="status" role="status" aria-live="polite"></p>
+  <script src="options.js"></script>
+</body>
+</html>
